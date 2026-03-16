@@ -1,0 +1,31 @@
+{
+  "parameter": "motionInterval",
+  "label": "current",
+  "value": [
+    0.12,
+    0.28
+  ],
+  "query": "expMotionMin=0.12&expMotionMax=0.28",
+  "url": "http://127.0.0.1:4173/reference-baseline.html?expMotionMin=0.12&expMotionMax=0.28",
+  "runtimePhase": "running",
+  "metrics": {
+    "samples": 12,
+    "sampleIntervalMs": 800,
+    "meanLumaAvg": 0.30300467605647063,
+    "stdLumaAvg": 0.06114508034956088,
+    "temporalPersistenceAvg": 0.9952598950591774,
+    "temporalDeltaAvg": 0.0020957014892110503,
+    "downwardBiasAvg": -0.000026035568473672186,
+    "renderTiming": {
+      "samples": 68,
+      "avgFrameMs": 41.72500000017531,
+      "p95FrameMs": 50.10000000000218,
+      "fpsApprox": 23.966446974135376
+    },
+    "screenshots": [
+      "screens/motionInterval-current-frame-00.png",
+      "screens/motionInterval-current-frame-06.png",
+      "screens/motionInterval-current-frame-11.png"
+    ]
+  }
+}

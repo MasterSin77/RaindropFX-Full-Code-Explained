@@ -1,0 +1,716 @@
+{
+  "generatedAt": "2026-03-16T02:47:32.391Z",
+  "batchName": "stage-c-batch3-optical-structure",
+  "outputDir": "C:\\Users\\cerul\\Rain Engine Replication\\tools\\logs\\behavioral-exp\\stage-c-batch3-optical-structure-2026-03-16T02-41-50-286Z",
+  "baselineUrl": "http://127.0.0.1:4173/reference-baseline.html",
+  "runs": [
+    {
+      "parameter": "refractBase",
+      "label": "low",
+      "value": 0.25,
+      "query": "expRefractBase=0.25",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expRefractBase=0.25",
+      "experimentNote": null,
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expRefractBase=0.250)",
+      "runtimeHealth": "health | phase=running | startupMs=1059 | frameTicks=7 | lastFrameAgoMs=1 | dropCount=2 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.30305191331982007,
+        "stdLumaAvg": 0.061199378607425324,
+        "temporalPersistenceAvg": 0.9966084922162213,
+        "temporalDeltaAvg": 0.002033950793189254,
+        "downwardBiasAvg": 0.00011588299874181802,
+        "streakBiasAvg": 0.000883520871737152,
+        "clusterLocalVarianceAvg": 0.0000308077045138986,
+        "spotCoverageAvg": 0.1740816438884072,
+        "renderTiming": {
+          "samples": 75,
+          "avgFrameMs": 37.94399999968213,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 26.354627872875223
+        },
+        "screenshots": [
+          "screens/refractBase-low-frame-00.png",
+          "screens/refractBase-low-frame-06.png",
+          "screens/refractBase-low-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": -0.00012621223762382394,
+        "stdLumaAvg": 0.00012970250226351787,
+        "temporalPersistenceAvg": 0.00030704959255556386,
+        "temporalDeltaAvg": -0.000019865839485040497,
+        "downwardBiasAvg": 0.0001590136469979762,
+        "streakBiasAvg": 0.00006822795921302121,
+        "clusterLocalVarianceAvg": -0.000007231070653972099,
+        "spotCoverageAvg": 0.00025118020287104303,
+        "fpsApprox": 1.067513764984561,
+        "avgFrameMs": -1.6018333339823556
+      }
+    },
+    {
+      "parameter": "refractBase",
+      "label": "current",
+      "value": 0.45,
+      "query": "expRefractBase=0.45",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expRefractBase=0.45",
+      "experimentNote": null,
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expRefractBase=0.450)",
+      "runtimeHealth": "health | phase=running | startupMs=723 | frameTicks=8 | lastFrameAgoMs=27 | dropCount=1 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.3031781255574439,
+        "stdLumaAvg": 0.061069676105161806,
+        "temporalPersistenceAvg": 0.9963014426236657,
+        "temporalDeltaAvg": 0.0020538166326742944,
+        "downwardBiasAvg": -0.00004313064825615816,
+        "streakBiasAvg": 0.0008152929125241308,
+        "clusterLocalVarianceAvg": 0.0000380387751678707,
+        "spotCoverageAvg": 0.17383046368553615,
+        "renderTiming": {
+          "samples": 72,
+          "avgFrameMs": 39.54583333366448,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 25.287114107890662
+        },
+        "screenshots": [
+          "screens/refractBase-current-frame-00.png",
+          "screens/refractBase-current-frame-06.png",
+          "screens/refractBase-current-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": 0,
+        "stdLumaAvg": 0,
+        "temporalPersistenceAvg": 0,
+        "temporalDeltaAvg": 0,
+        "downwardBiasAvg": 0,
+        "streakBiasAvg": 0,
+        "clusterLocalVarianceAvg": 0,
+        "spotCoverageAvg": 0,
+        "fpsApprox": 0,
+        "avgFrameMs": 0
+      }
+    },
+    {
+      "parameter": "refractBase",
+      "label": "high",
+      "value": 0.7,
+      "query": "expRefractBase=0.70",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expRefractBase=0.70",
+      "experimentNote": null,
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expRefractBase=0.700)",
+      "runtimeHealth": "health | phase=running | startupMs=687 | frameTicks=8 | lastFrameAgoMs=32 | dropCount=1 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.30331216305082814,
+        "stdLumaAvg": 0.06106359105196399,
+        "temporalPersistenceAvg": 0.9933660046160071,
+        "temporalDeltaAvg": 0.0021876539147127655,
+        "downwardBiasAvg": 0.0001212350961840429,
+        "streakBiasAvg": 0.0009049273496429625,
+        "clusterLocalVarianceAvg": 0.000051044099626624375,
+        "spotCoverageAvg": 0.17287735524450498,
+        "renderTiming": {
+          "samples": 72,
+          "avgFrameMs": 39.444444444278865,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 25.35211267616276
+        },
+        "screenshots": [
+          "screens/refractBase-high-frame-00.png",
+          "screens/refractBase-high-frame-06.png",
+          "screens/refractBase-high-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": 0.00013403749338425364,
+        "stdLumaAvg": -0.000006085053197817103,
+        "temporalPersistenceAvg": -0.0029354380076586084,
+        "temporalDeltaAvg": 0.00013383728203847107,
+        "downwardBiasAvg": 0.00016436574444020106,
+        "streakBiasAvg": 0.0000896344371188317,
+        "clusterLocalVarianceAvg": 0.000013005324458753676,
+        "spotCoverageAvg": -0.0009531084410311641,
+        "fpsApprox": 0.06499856827209882,
+        "avgFrameMs": -0.10138888938561763
+      }
+    },
+    {
+      "parameter": "refractScale",
+      "label": "low",
+      "value": 0.35,
+      "query": "expRefractScale=0.35",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expRefractScale=0.35",
+      "experimentNote": null,
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expRefractScale=0.350)",
+      "runtimeHealth": "health | phase=running | startupMs=675 | frameTicks=8 | lastFrameAgoMs=26 | dropCount=2 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.30336223000522844,
+        "stdLumaAvg": 0.061160913833812204,
+        "temporalPersistenceAvg": 0.996913324572607,
+        "temporalDeltaAvg": 0.0019061515748415802,
+        "downwardBiasAvg": -0.000044171844421352965,
+        "streakBiasAvg": 0.0007208190748169569,
+        "clusterLocalVarianceAvg": 0.000036107103977373564,
+        "spotCoverageAvg": 0.1721238146358919,
+        "renderTiming": {
+          "samples": 72,
+          "avgFrameMs": 39.26388888872331,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 25.468694729502523
+        },
+        "screenshots": [
+          "screens/refractScale-low-frame-00.png",
+          "screens/refractScale-low-frame-06.png",
+          "screens/refractScale-low-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": -0.0000788360567124391,
+        "stdLumaAvg": 0.0001821012246812359,
+        "temporalPersistenceAvg": 0.00048726652083530553,
+        "temporalDeltaAvg": -0.00004003433023039792,
+        "downwardBiasAvg": -0.0000962832999924703,
+        "streakBiasAvg": -0.00009617275871565004,
+        "clusterLocalVarianceAvg": -0.0000019320022632221087,
+        "spotCoverageAvg": -0.001713530699037985,
+        "fpsApprox": -0.5943564326239255,
+        "avgFrameMs": 0.8953957380383599
+      }
+    },
+    {
+      "parameter": "refractScale",
+      "label": "current",
+      "value": 0.62,
+      "query": "expRefractScale=0.62",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expRefractScale=0.62",
+      "experimentNote": null,
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expRefractScale=0.620)",
+      "runtimeHealth": "health | phase=running | startupMs=646 | frameTicks=8 | lastFrameAgoMs=28 | dropCount=1 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.3034410660619409,
+        "stdLumaAvg": 0.06097881260913097,
+        "temporalPersistenceAvg": 0.9964260580517716,
+        "temporalDeltaAvg": 0.001946185905071978,
+        "downwardBiasAvg": 0.00005211145557111733,
+        "streakBiasAvg": 0.000816991833532607,
+        "clusterLocalVarianceAvg": 0.00003803910624059567,
+        "spotCoverageAvg": 0.1738373453349299,
+        "renderTiming": {
+          "samples": 73,
+          "avgFrameMs": 38.36849315068495,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 26.06305116212645
+        },
+        "screenshots": [
+          "screens/refractScale-current-frame-00.png",
+          "screens/refractScale-current-frame-06.png",
+          "screens/refractScale-current-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": 0,
+        "stdLumaAvg": 0,
+        "temporalPersistenceAvg": 0,
+        "temporalDeltaAvg": 0,
+        "downwardBiasAvg": 0,
+        "streakBiasAvg": 0,
+        "clusterLocalVarianceAvg": 0,
+        "spotCoverageAvg": 0,
+        "fpsApprox": 0,
+        "avgFrameMs": 0
+      }
+    },
+    {
+      "parameter": "refractScale",
+      "label": "high",
+      "value": 0.9,
+      "query": "expRefractScale=0.90",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expRefractScale=0.90",
+      "experimentNote": null,
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expRefractScale=0.900)",
+      "runtimeHealth": "health | phase=running | startupMs=656 | frameTicks=8 | lastFrameAgoMs=35 | dropCount=2 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.30311465826943124,
+        "stdLumaAvg": 0.06127250934722326,
+        "temporalPersistenceAvg": 0.9949529795296176,
+        "temporalDeltaAvg": 0.002156454759705729,
+        "downwardBiasAvg": 0.00013679422007993982,
+        "streakBiasAvg": 0.0008592009933823542,
+        "clusterLocalVarianceAvg": 0.00004308764700653934,
+        "spotCoverageAvg": 0.17339347894903448,
+        "renderTiming": {
+          "samples": 71,
+          "avgFrameMs": 39.843661971663096,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 25.098094665876904
+        },
+        "screenshots": [
+          "screens/refractScale-high-frame-00.png",
+          "screens/refractScale-high-frame-06.png",
+          "screens/refractScale-high-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": -0.000326407792509642,
+        "stdLumaAvg": 0.0002936967380922917,
+        "temporalPersistenceAvg": -0.0014730785221540588,
+        "temporalDeltaAvg": 0.0002102688546337507,
+        "downwardBiasAvg": 0.00008468276450882249,
+        "streakBiasAvg": 0.00004220915984974724,
+        "clusterLocalVarianceAvg": 0.0000050485407659436646,
+        "spotCoverageAvg": -0.00044386638589541394,
+        "fpsApprox": -0.9649564962495454,
+        "avgFrameMs": 1.4751688209781477
+      }
+    },
+    {
+      "parameter": "smoothRaindrop",
+      "label": "low",
+      "value": [
+        0.88,
+        0.98
+      ],
+      "query": "expSmoothMin=0.88&expSmoothMax=0.98",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expSmoothMin=0.88&expSmoothMax=0.98",
+      "experimentNote": null,
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expSmooth=[0.880,0.980])",
+      "runtimeHealth": "health | phase=running | startupMs=631 | frameTicks=8 | lastFrameAgoMs=26 | dropCount=1 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.3026262331740264,
+        "stdLumaAvg": 0.06137832421578456,
+        "temporalPersistenceAvg": 0.9909248997862512,
+        "temporalDeltaAvg": 0.0028120454447933966,
+        "downwardBiasAvg": -0.00022699186044410953,
+        "streakBiasAvg": 0.0008917344988701388,
+        "clusterLocalVarianceAvg": 0.00008634370037838702,
+        "spotCoverageAvg": 0.17353799358630276,
+        "renderTiming": {
+          "samples": 72,
+          "avgFrameMs": 39.25416666716339,
+          "p95FrameMs": 50.10000000000218,
+          "fpsApprox": 25.47500265332375
+        },
+        "screenshots": [
+          "screens/smoothRaindrop-low-frame-00.png",
+          "screens/smoothRaindrop-low-frame-06.png",
+          "screens/smoothRaindrop-low-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": -0.0007062672854213359,
+        "stdLumaAvg": 0.00031775311322862487,
+        "temporalPersistenceAvg": -0.005338269269260176,
+        "temporalDeltaAvg": 0.0007796374776539304,
+        "downwardBiasAvg": -0.0002389949734166982,
+        "streakBiasAvg": 0.00008862831086885398,
+        "clusterLocalVarianceAvg": 0.00004800113829746251,
+        "spotCoverageAvg": -0.00006193484454353193,
+        "fpsApprox": 0.5062136395909143,
+        "avgFrameMs": -0.7958333328366081
+      }
+    },
+    {
+      "parameter": "smoothRaindrop",
+      "label": "current",
+      "value": [
+        0.95,
+        1
+      ],
+      "query": "expSmoothMin=0.95&expSmoothMax=1.00",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expSmoothMin=0.95&expSmoothMax=1.00",
+      "experimentNote": null,
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expSmooth=[0.950,1.000])",
+      "runtimeHealth": "health | phase=running | startupMs=680 | frameTicks=8 | lastFrameAgoMs=22 | dropCount=2 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.30333250045944776,
+        "stdLumaAvg": 0.06106057110255594,
+        "temporalPersistenceAvg": 0.9962631690555114,
+        "temporalDeltaAvg": 0.002032407967139466,
+        "downwardBiasAvg": 0.000012003112972588683,
+        "streakBiasAvg": 0.0008031061880012848,
+        "clusterLocalVarianceAvg": 0.000038342562080924515,
+        "spotCoverageAvg": 0.1735999284308463,
+        "renderTiming": {
+          "samples": 70,
+          "avgFrameMs": 40.05,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 24.968789013732835
+        },
+        "screenshots": [
+          "screens/smoothRaindrop-current-frame-00.png",
+          "screens/smoothRaindrop-current-frame-06.png",
+          "screens/smoothRaindrop-current-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": 0,
+        "stdLumaAvg": 0,
+        "temporalPersistenceAvg": 0,
+        "temporalDeltaAvg": 0,
+        "downwardBiasAvg": 0,
+        "streakBiasAvg": 0,
+        "clusterLocalVarianceAvg": 0,
+        "spotCoverageAvg": 0,
+        "fpsApprox": 0,
+        "avgFrameMs": 0
+      }
+    },
+    {
+      "parameter": "smoothRaindrop",
+      "label": "high",
+      "value": [
+        0.975,
+        1
+      ],
+      "query": "expSmoothMin=0.975&expSmoothMax=1.00",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expSmoothMin=0.975&expSmoothMax=1.00",
+      "experimentNote": null,
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expSmooth=[0.975,1.000])",
+      "runtimeHealth": "health | phase=running | startupMs=658 | frameTicks=8 | lastFrameAgoMs=24 | dropCount=2 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.3035325247395257,
+        "stdLumaAvg": 0.061318298732739994,
+        "temporalPersistenceAvg": 0.997124487432561,
+        "temporalDeltaAvg": 0.0018164729787804779,
+        "downwardBiasAvg": 0.00004523517445299451,
+        "streakBiasAvg": 0.0007938794286489423,
+        "clusterLocalVarianceAvg": 0.000026767994701417588,
+        "spotCoverageAvg": 0.1721375779346794,
+        "renderTiming": {
+          "samples": 71,
+          "avgFrameMs": 39.65352112659267,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 25.21844142938858
+        },
+        "screenshots": [
+          "screens/smoothRaindrop-high-frame-00.png",
+          "screens/smoothRaindrop-high-frame-06.png",
+          "screens/smoothRaindrop-high-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": 0.00020002428007792616,
+        "stdLumaAvg": 0.000257727630184057,
+        "temporalPersistenceAvg": 0.0008613183770496136,
+        "temporalDeltaAvg": -0.00021593498835898828,
+        "downwardBiasAvg": 0.000033232061480405825,
+        "streakBiasAvg": -0.00000922675935234249,
+        "clusterLocalVarianceAvg": -0.000011574567379506928,
+        "spotCoverageAvg": -0.0014623504961668865,
+        "fpsApprox": 0.24965241565574559,
+        "avgFrameMs": -0.39647887340732524
+      }
+    },
+    {
+      "parameter": "raindropEraserSize",
+      "label": "low",
+      "value": [
+        0.84,
+        0.96
+      ],
+      "query": "expEraserMin=0.84&expEraserMax=0.96",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expEraserMin=0.84&expEraserMax=0.96",
+      "experimentNote": null,
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expEraser=[0.840,0.960])",
+      "runtimeHealth": "health | phase=running | startupMs=683 | frameTicks=8 | lastFrameAgoMs=27 | dropCount=2 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.30259110702529657,
+        "stdLumaAvg": 0.06153963401166861,
+        "temporalPersistenceAvg": 0.9941856011959178,
+        "temporalDeltaAvg": 0.0022756671663406954,
+        "downwardBiasAvg": -0.000045666662730809385,
+        "streakBiasAvg": 0.000897765201365856,
+        "clusterLocalVarianceAvg": 0.00003900230351238625,
+        "spotCoverageAvg": 0.1746700249115708,
+        "renderTiming": {
+          "samples": 72,
+          "avgFrameMs": 39.0569444442789,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 25.603641406886375
+        },
+        "screenshots": [
+          "screens/raindropEraserSize-low-frame-00.png",
+          "screens/raindropEraserSize-low-frame-06.png",
+          "screens/raindropEraserSize-low-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": -0.0007080606594456751,
+        "stdLumaAvg": 0.00019306005941220616,
+        "temporalPersistenceAvg": -0.002197560372577567,
+        "temporalDeltaAvg": 0.0002303295677095066,
+        "downwardBiasAvg": -0.00012702594904979612,
+        "streakBiasAvg": 0.00011853204461460343,
+        "clusterLocalVarianceAvg": 0.000002792878131790715,
+        "spotCoverageAvg": 0.0019406251290309262,
+        "fpsApprox": 0.6826164858614518,
+        "avgFrameMs": -1.0698161191013824
+      }
+    },
+    {
+      "parameter": "raindropEraserSize",
+      "label": "current",
+      "value": [
+        0.93,
+        1
+      ],
+      "query": "expEraserMin=0.93&expEraserMax=1.00",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expEraserMin=0.93&expEraserMax=1.00",
+      "experimentNote": null,
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expEraser=[0.930,1.000])",
+      "runtimeHealth": "health | phase=running | startupMs=647 | frameTicks=8 | lastFrameAgoMs=31 | dropCount=1 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.30329916768474224,
+        "stdLumaAvg": 0.06134657395225641,
+        "temporalPersistenceAvg": 0.9963831615684954,
+        "temporalDeltaAvg": 0.002045337598631189,
+        "downwardBiasAvg": 0.00008135928631898674,
+        "streakBiasAvg": 0.0007792331567512525,
+        "clusterLocalVarianceAvg": 0.00003620942538059553,
+        "spotCoverageAvg": 0.17272939978253987,
+        "renderTiming": {
+          "samples": 71,
+          "avgFrameMs": 40.12676056338028,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 24.921024921024923
+        },
+        "screenshots": [
+          "screens/raindropEraserSize-current-frame-00.png",
+          "screens/raindropEraserSize-current-frame-06.png",
+          "screens/raindropEraserSize-current-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": 0,
+        "stdLumaAvg": 0,
+        "temporalPersistenceAvg": 0,
+        "temporalDeltaAvg": 0,
+        "downwardBiasAvg": 0,
+        "streakBiasAvg": 0,
+        "clusterLocalVarianceAvg": 0,
+        "spotCoverageAvg": 0,
+        "fpsApprox": 0,
+        "avgFrameMs": 0
+      }
+    },
+    {
+      "parameter": "raindropEraserSize",
+      "label": "high",
+      "value": [
+        0.97,
+        1
+      ],
+      "query": "expEraserMin=0.97&expEraserMax=1.00",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expEraserMin=0.97&expEraserMax=1.00",
+      "experimentNote": null,
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expEraser=[0.970,1.000])",
+      "runtimeHealth": "health | phase=running | startupMs=668 | frameTicks=9 | lastFrameAgoMs=30 | dropCount=2 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.3034262898734193,
+        "stdLumaAvg": 0.06124847844957796,
+        "temporalPersistenceAvg": 0.9956690900987283,
+        "temporalDeltaAvg": 0.0019781815649960394,
+        "downwardBiasAvg": -0.00011801165798190501,
+        "streakBiasAvg": 0.0008514658365225769,
+        "clusterLocalVarianceAvg": 0.00003957960358297532,
+        "spotCoverageAvg": 0.17388207605598913,
+        "renderTiming": {
+          "samples": 72,
+          "avgFrameMs": 38.95555555555555,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 25.670279520821452
+        },
+        "screenshots": [
+          "screens/raindropEraserSize-high-frame-00.png",
+          "screens/raindropEraserSize-high-frame-06.png",
+          "screens/raindropEraserSize-high-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": 0.0001271221886770535,
+        "stdLumaAvg": -0.00009809550267844691,
+        "temporalPersistenceAvg": -0.0007140714697670969,
+        "temporalDeltaAvg": -0.00006715603363514943,
+        "downwardBiasAvg": -0.00019937094430089175,
+        "streakBiasAvg": 0.00007223267977132439,
+        "clusterLocalVarianceAvg": 0.00000337017820237979,
+        "spotCoverageAvg": 0.0011526762734492546,
+        "fpsApprox": 0.7492545997965294,
+        "avgFrameMs": -1.1712050078247316
+      }
+    },
+    {
+      "parameter": "raindropCompose",
+      "label": "low",
+      "value": "harder",
+      "query": "expCompose=harder",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expCompose=harder",
+      "experimentNote": "Source exposes only two legal modes. High run repeats current for noise-control consistency.",
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expCompose=harder)",
+      "runtimeHealth": "health | phase=running | startupMs=722 | frameTicks=8 | lastFrameAgoMs=73 | dropCount=2 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.3022779116703828,
+        "stdLumaAvg": 0.061402688055512,
+        "temporalPersistenceAvg": 0.9828612171942567,
+        "temporalDeltaAvg": 0.0034691768745078173,
+        "downwardBiasAvg": -0.00019128371301518394,
+        "streakBiasAvg": 0.0014139852222343635,
+        "clusterLocalVarianceAvg": 0.00012128606717005715,
+        "spotCoverageAvg": 0.1713289841309165,
+        "renderTiming": {
+          "samples": 72,
+          "avgFrameMs": 39.18611111127666,
+          "p95FrameMs": 50.10000000000218,
+          "fpsApprox": 25.51924576440626
+        },
+        "screenshots": [
+          "screens/raindropCompose-low-frame-00.png",
+          "screens/raindropCompose-low-frame-06.png",
+          "screens/raindropCompose-low-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": -0.001037087688675331,
+        "stdLumaAvg": 0.000011825930526801476,
+        "temporalPersistenceAvg": -0.012217993184991394,
+        "temporalDeltaAvg": 0.0013717162531824171,
+        "downwardBiasAvg": -0.00020627255810151175,
+        "streakBiasAvg": 0.0006152416489153001,
+        "clusterLocalVarianceAvg": 0.00007737411400618612,
+        "spotCoverageAvg": -0.003065774804905219,
+        "fpsApprox": 0.939731034357095,
+        "avgFrameMs": -1.4981746031793364
+      }
+    },
+    {
+      "parameter": "raindropCompose",
+      "label": "current",
+      "value": "smoother",
+      "query": "expCompose=smoother",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expCompose=smoother",
+      "experimentNote": "Source exposes only two legal modes. High run repeats current for noise-control consistency.",
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expCompose=smoother)",
+      "runtimeHealth": "health | phase=running | startupMs=670 | frameTicks=8 | lastFrameAgoMs=26 | dropCount=1 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.30331499935905815,
+        "stdLumaAvg": 0.0613908621249852,
+        "temporalPersistenceAvg": 0.9950792103792481,
+        "temporalDeltaAvg": 0.0020974606213254,
+        "downwardBiasAvg": 0.000014988845086327807,
+        "streakBiasAvg": 0.0007987435733190634,
+        "clusterLocalVarianceAvg": 0.00004391195316387103,
+        "spotCoverageAvg": 0.1743947589358217,
+        "renderTiming": {
+          "samples": 70,
+          "avgFrameMs": 40.684285714455996,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 24.579514730049166
+        },
+        "screenshots": [
+          "screens/raindropCompose-current-frame-00.png",
+          "screens/raindropCompose-current-frame-06.png",
+          "screens/raindropCompose-current-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": 0,
+        "stdLumaAvg": 0,
+        "temporalPersistenceAvg": 0,
+        "temporalDeltaAvg": 0,
+        "downwardBiasAvg": 0,
+        "streakBiasAvg": 0,
+        "clusterLocalVarianceAvg": 0,
+        "spotCoverageAvg": 0,
+        "fpsApprox": 0,
+        "avgFrameMs": 0
+      }
+    },
+    {
+      "parameter": "raindropCompose",
+      "label": "high",
+      "value": "smoother",
+      "query": "expCompose=smoother&expComposeRepeat=1",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expCompose=smoother&expComposeRepeat=1",
+      "experimentNote": "Source exposes only two legal modes. High run repeats current for noise-control consistency.",
+      "runtimePhase": "running",
+      "runtimeStatus": "Background: preset night-boulevard (raindrop-fx active | expCompose=smoother)",
+      "runtimeHealth": "health | phase=running | startupMs=691 | frameTicks=9 | lastFrameAgoMs=1 | dropCount=2 | engineLikelyRunning=true",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.30311440986077853,
+        "stdLumaAvg": 0.061291467697466046,
+        "temporalPersistenceAvg": 0.9960465767199416,
+        "temporalDeltaAvg": 0.0021180211349805383,
+        "downwardBiasAvg": 0.00022199968034652962,
+        "streakBiasAvg": 0.0008538204642736998,
+        "clusterLocalVarianceAvg": 0.00003865346729708078,
+        "spotCoverageAvg": 0.17241284391042844,
+        "renderTiming": {
+          "samples": 71,
+          "avgFrameMs": 39.88732394299038,
+          "p95FrameMs": 50.10000000000218,
+          "fpsApprox": 25.070621469348676
+        },
+        "screenshots": [
+          "screens/raindropCompose-high-frame-00.png",
+          "screens/raindropCompose-high-frame-06.png",
+          "screens/raindropCompose-high-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "meanLumaAvg": -0.00020058949827961303,
+        "stdLumaAvg": -0.00009939442751915467,
+        "temporalPersistenceAvg": 0.0009673663406934985,
+        "temporalDeltaAvg": 0.00002056051365513815,
+        "downwardBiasAvg": 0.0002070108352602018,
+        "streakBiasAvg": 0.00005507689095463639,
+        "clusterLocalVarianceAvg": -0.000005258485866790251,
+        "spotCoverageAvg": -0.0019819150253932716,
+        "fpsApprox": 0.49110673929951076,
+        "avgFrameMs": -0.7969617714656181
+      }
+    }
+  ]
+}

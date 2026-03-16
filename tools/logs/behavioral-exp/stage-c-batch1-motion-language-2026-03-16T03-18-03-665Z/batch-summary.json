@@ -1,0 +1,341 @@
+{
+  "generatedAt": "2026-03-16T03:21:34.344Z",
+  "batchName": "stage-c-batch1-motion-language",
+  "outputDir": "C:\\Users\\cerul\\RaindropFX-Reconstruction\\tools\\logs\\behavioral-exp\\stage-c-batch1-motion-language-2026-03-16T03-18-03-665Z",
+  "baselineUrl": "http://127.0.0.1:4173/reference-baseline.html",
+  "runs": [
+    {
+      "parameter": "slipRate",
+      "label": "low",
+      "value": 0.55,
+      "query": "expSlipRate=0.55",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expSlipRate=0.55",
+      "runtimePhase": "running",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.3036550535270846,
+        "stdLumaAvg": 0.06119457024373631,
+        "temporalPersistenceAvg": 0.9964985276041468,
+        "temporalDeltaAvg": 0.0019691067758928235,
+        "downwardBiasAvg": 0.00014432647061202175,
+        "renderTiming": {
+          "samples": 70,
+          "avgFrameMs": 40.03857142840113,
+          "p95FrameMs": 50.10000000000218,
+          "fpsApprox": 24.975916081028203
+        },
+        "screenshots": [
+          "screens/slipRate-low-frame-00.png",
+          "screens/slipRate-low-frame-06.png",
+          "screens/slipRate-low-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "temporalPersistenceAvg": 0.0010362068059852625,
+        "temporalDeltaAvg": -0.00010537631398105157,
+        "downwardBiasAvg": 0.00018939890124729117,
+        "stdLumaAvg": -0.00004697342823212214,
+        "fpsApprox": 1.2380950005261653,
+        "avgFrameMs": -2.088294243418602
+      }
+    },
+    {
+      "parameter": "slipRate",
+      "label": "current",
+      "value": 0.74,
+      "query": "expSlipRate=0.74",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expSlipRate=0.74",
+      "runtimePhase": "running",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.3029681993044368,
+        "stdLumaAvg": 0.061241543671968435,
+        "temporalPersistenceAvg": 0.9954623207981615,
+        "temporalDeltaAvg": 0.002074483089873875,
+        "downwardBiasAvg": -0.000045072430635269406,
+        "renderTiming": {
+          "samples": 67,
+          "avgFrameMs": 42.12686567181973,
+          "p95FrameMs": 50.10000000000218,
+          "fpsApprox": 23.737821080502037
+        },
+        "screenshots": [
+          "screens/slipRate-current-frame-00.png",
+          "screens/slipRate-current-frame-06.png",
+          "screens/slipRate-current-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "temporalPersistenceAvg": 0,
+        "temporalDeltaAvg": 0,
+        "downwardBiasAvg": 0,
+        "stdLumaAvg": 0,
+        "fpsApprox": 0,
+        "avgFrameMs": 0
+      }
+    },
+    {
+      "parameter": "slipRate",
+      "label": "high",
+      "value": 0.9,
+      "query": "expSlipRate=0.90",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expSlipRate=0.90",
+      "runtimePhase": "running",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.3028604109532072,
+        "stdLumaAvg": 0.06147883165972309,
+        "temporalPersistenceAvg": 0.9962570013047689,
+        "temporalDeltaAvg": 0.002099415310043389,
+        "downwardBiasAvg": -0.00001881619020413253,
+        "renderTiming": {
+          "samples": 66,
+          "avgFrameMs": 42.454545454364826,
+          "p95FrameMs": 50.10000000000218,
+          "fpsApprox": 23.554603854489937
+        },
+        "screenshots": [
+          "screens/slipRate-high-frame-00.png",
+          "screens/slipRate-high-frame-06.png",
+          "screens/slipRate-high-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "temporalPersistenceAvg": 0.0007946805066073592,
+        "temporalDeltaAvg": 0.000024932220169513776,
+        "downwardBiasAvg": 0.000026256240431136877,
+        "stdLumaAvg": 0.00023728798775465854,
+        "fpsApprox": -0.18321722601210055,
+        "avgFrameMs": 0.327679782545097
+      }
+    },
+    {
+      "parameter": "motionInterval",
+      "label": "low",
+      "value": [
+        0.06,
+        0.14
+      ],
+      "query": "expMotionMin=0.06&expMotionMax=0.14",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expMotionMin=0.06&expMotionMax=0.14",
+      "runtimePhase": "running",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.30319788447032564,
+        "stdLumaAvg": 0.06140449765381673,
+        "temporalPersistenceAvg": 0.994951655395839,
+        "temporalDeltaAvg": 0.0020933399043885606,
+        "downwardBiasAvg": -0.000006458692892820992,
+        "renderTiming": {
+          "samples": 69,
+          "avgFrameMs": 41.218840580401235,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 24.26075032482793
+        },
+        "screenshots": [
+          "screens/motionInterval-low-frame-00.png",
+          "screens/motionInterval-low-frame-06.png",
+          "screens/motionInterval-low-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "temporalPersistenceAvg": -0.0003082396633384832,
+        "temporalDeltaAvg": -0.000002361584822489684,
+        "downwardBiasAvg": 0.000019576875580851194,
+        "stdLumaAvg": 0.0002594173042558545,
+        "fpsApprox": 0.2943033506925552,
+        "avgFrameMs": -0.5061594197740718
+      }
+    },
+    {
+      "parameter": "motionInterval",
+      "label": "current",
+      "value": [
+        0.12,
+        0.28
+      ],
+      "query": "expMotionMin=0.12&expMotionMax=0.28",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expMotionMin=0.12&expMotionMax=0.28",
+      "runtimePhase": "running",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.30300467605647063,
+        "stdLumaAvg": 0.06114508034956088,
+        "temporalPersistenceAvg": 0.9952598950591774,
+        "temporalDeltaAvg": 0.0020957014892110503,
+        "downwardBiasAvg": -0.000026035568473672186,
+        "renderTiming": {
+          "samples": 68,
+          "avgFrameMs": 41.72500000017531,
+          "p95FrameMs": 50.10000000000218,
+          "fpsApprox": 23.966446974135376
+        },
+        "screenshots": [
+          "screens/motionInterval-current-frame-00.png",
+          "screens/motionInterval-current-frame-06.png",
+          "screens/motionInterval-current-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "temporalPersistenceAvg": 0,
+        "temporalDeltaAvg": 0,
+        "downwardBiasAvg": 0,
+        "stdLumaAvg": 0,
+        "fpsApprox": 0,
+        "avgFrameMs": 0
+      }
+    },
+    {
+      "parameter": "motionInterval",
+      "label": "high",
+      "value": [
+        0.2,
+        0.45
+      ],
+      "query": "expMotionMin=0.20&expMotionMax=0.45",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expMotionMin=0.20&expMotionMax=0.45",
+      "runtimePhase": "running",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.3029982275353917,
+        "stdLumaAvg": 0.06127422120489042,
+        "temporalPersistenceAvg": 0.9960678489431687,
+        "temporalDeltaAvg": 0.0020016990152029023,
+        "downwardBiasAvg": 0.000017017111088187114,
+        "renderTiming": {
+          "samples": 69,
+          "avgFrameMs": 40.98405797049618,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 24.39973124964554
+        },
+        "screenshots": [
+          "screens/motionInterval-high-frame-00.png",
+          "screens/motionInterval-high-frame-06.png",
+          "screens/motionInterval-high-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "temporalPersistenceAvg": 0.0008079538839912415,
+        "temporalDeltaAvg": -0.00009400247400814798,
+        "downwardBiasAvg": 0.0000430526795618593,
+        "stdLumaAvg": 0.00012914085532954311,
+        "fpsApprox": 0.43328427551016446,
+        "avgFrameMs": -0.7409420296791254
+      }
+    },
+    {
+      "parameter": "gravity",
+      "label": "low",
+      "value": 1800,
+      "query": "expGravity=1800",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expGravity=1800",
+      "runtimePhase": "running",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.3031790240606705,
+        "stdLumaAvg": 0.06130602069309968,
+        "temporalPersistenceAvg": 0.9952060202966433,
+        "temporalDeltaAvg": 0.0020605172718728133,
+        "downwardBiasAvg": 0.00010838704742997177,
+        "renderTiming": {
+          "samples": 67,
+          "avgFrameMs": 42.36865671659586,
+          "p95FrameMs": 50.099999999998545,
+          "fpsApprox": 23.60235318974129
+        },
+        "screenshots": [
+          "screens/gravity-low-frame-00.png",
+          "screens/gravity-low-frame-06.png",
+          "screens/gravity-low-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "temporalPersistenceAvg": -0.00031476112465689265,
+        "temporalDeltaAvg": -0.00008537645971009884,
+        "downwardBiasAvg": 0.00008252019859759803,
+        "stdLumaAvg": 0.00014532567021908332,
+        "fpsApprox": 0.39478611664799246,
+        "avgFrameMs": -0.7207372233399454
+      }
+    },
+    {
+      "parameter": "gravity",
+      "label": "current",
+      "value": 2400,
+      "query": "expGravity=2400",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expGravity=2400",
+      "runtimePhase": "running",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.3028946539812197,
+        "stdLumaAvg": 0.061160695022880594,
+        "temporalPersistenceAvg": 0.9955207814213002,
+        "temporalDeltaAvg": 0.002145893731582912,
+        "downwardBiasAvg": 0.00002586684883237373,
+        "renderTiming": {
+          "samples": 66,
+          "avgFrameMs": 43.0893939399358,
+          "p95FrameMs": 50.10000000000218,
+          "fpsApprox": 23.207567073093298
+        },
+        "screenshots": [
+          "screens/gravity-current-frame-00.png",
+          "screens/gravity-current-frame-06.png",
+          "screens/gravity-current-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "temporalPersistenceAvg": 0,
+        "temporalDeltaAvg": 0,
+        "downwardBiasAvg": 0,
+        "stdLumaAvg": 0,
+        "fpsApprox": 0,
+        "avgFrameMs": 0
+      }
+    },
+    {
+      "parameter": "gravity",
+      "label": "high",
+      "value": 3000,
+      "query": "expGravity=3000",
+      "url": "http://127.0.0.1:4173/reference-baseline.html?expGravity=3000",
+      "runtimePhase": "running",
+      "metrics": {
+        "samples": 12,
+        "sampleIntervalMs": 800,
+        "meanLumaAvg": 0.30303018083894767,
+        "stdLumaAvg": 0.06117641146319714,
+        "temporalPersistenceAvg": 0.9950151412874647,
+        "temporalDeltaAvg": 0.002097007156694625,
+        "downwardBiasAvg": 0.000034636216663108677,
+        "renderTiming": {
+          "samples": 68,
+          "avgFrameMs": 41.79558823459288,
+          "p95FrameMs": 50.10000000000218,
+          "fpsApprox": 23.925970233679635
+        },
+        "screenshots": [
+          "screens/gravity-high-frame-00.png",
+          "screens/gravity-high-frame-06.png",
+          "screens/gravity-high-frame-11.png"
+        ]
+      },
+      "metricDeltaFromCurrent": {
+        "temporalPersistenceAvg": -0.0005056401338354721,
+        "temporalDeltaAvg": -0.000048886574888287303,
+        "downwardBiasAvg": 0.000008769367830734947,
+        "stdLumaAvg": 0.000015716440316546065,
+        "fpsApprox": 0.7184031605863375,
+        "avgFrameMs": -1.2938057053429262
+      }
+    }
+  ]
+}

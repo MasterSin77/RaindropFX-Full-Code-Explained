@@ -1,0 +1,28 @@
+{
+  "parameter": "slipRate",
+  "label": "low",
+  "value": 0.55,
+  "query": "expSlipRate=0.55",
+  "url": "http://127.0.0.1:4173/reference-baseline.html?expSlipRate=0.55",
+  "runtimePhase": "running",
+  "metrics": {
+    "samples": 12,
+    "sampleIntervalMs": 800,
+    "meanLumaAvg": 0.3036550535270846,
+    "stdLumaAvg": 0.06119457024373631,
+    "temporalPersistenceAvg": 0.9964985276041468,
+    "temporalDeltaAvg": 0.0019691067758928235,
+    "downwardBiasAvg": 0.00014432647061202175,
+    "renderTiming": {
+      "samples": 70,
+      "avgFrameMs": 40.03857142840113,
+      "p95FrameMs": 50.10000000000218,
+      "fpsApprox": 24.975916081028203
+    },
+    "screenshots": [
+      "screens/slipRate-low-frame-00.png",
+      "screens/slipRate-low-frame-06.png",
+      "screens/slipRate-low-frame-11.png"
+    ]
+  }
+}

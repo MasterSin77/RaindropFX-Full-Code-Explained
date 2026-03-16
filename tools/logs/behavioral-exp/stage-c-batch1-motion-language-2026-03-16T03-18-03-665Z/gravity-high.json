@@ -1,0 +1,28 @@
+{
+  "parameter": "gravity",
+  "label": "high",
+  "value": 3000,
+  "query": "expGravity=3000",
+  "url": "http://127.0.0.1:4173/reference-baseline.html?expGravity=3000",
+  "runtimePhase": "running",
+  "metrics": {
+    "samples": 12,
+    "sampleIntervalMs": 800,
+    "meanLumaAvg": 0.30303018083894767,
+    "stdLumaAvg": 0.06117641146319714,
+    "temporalPersistenceAvg": 0.9950151412874647,
+    "temporalDeltaAvg": 0.002097007156694625,
+    "downwardBiasAvg": 0.000034636216663108677,
+    "renderTiming": {
+      "samples": 68,
+      "avgFrameMs": 41.79558823459288,
+      "p95FrameMs": 50.10000000000218,
+      "fpsApprox": 23.925970233679635
+    },
+    "screenshots": [
+      "screens/gravity-high-frame-00.png",
+      "screens/gravity-high-frame-06.png",
+      "screens/gravity-high-frame-11.png"
+    ]
+  }
+}
